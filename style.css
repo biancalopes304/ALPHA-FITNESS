@@ -1,0 +1,545 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+/* DESLIZAMENTO TOPO */
+html {
+    scroll-behavior: smooth;
+}
+#textoQuemSomos,
+#tituloObjetivo,
+#informacoes {
+    scroll-margin-top: 140px;
+}
+/* TOPO */
+header, #topo {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #000000;
+    /* Fundo preto no meio */
+    border: 1px solid #F36F07;
+    /* Linha sólida colorida (3px de espessura) */
+    color: #ffffff;
+}
+
+#topo {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+/* IMG */
+#logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 30px;
+}
+
+/* NOMES TOPO */
+#topo ul {
+    display: flex;
+    flex: 1;
+    /* ocupa o espaço restante */
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    flex-wrap: wrap;
+    /* quebra a linha se faltar espaço */
+}
+
+/* NOMES TOPO */
+#topo a {
+    text-decoration: none;
+    color: #F36F07;
+    padding: 5px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+#topo a:hover {
+    text-decoration: underline;
+    font-size: 22px;
+}
+
+/* IMAGEM DO MEIO */
+#fotomeio {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+#imagemMeio {
+    width: 90%;
+    max-width: 1200px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* QUEM SOMOS */
+#QuemSomos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    background: black;
+    color: white;
+}
+
+#homemlaranja {
+    width: 200%;
+    max-width: 380px;
+    /* ou 350px */
+}
+
+#textoQuemSomos {
+    flex: 1;
+}
+
+#textoQuemSomos {
+    flex: 1;
+    max-width: 680px;
+}
+
+#logoNome {
+    width: 100%;
+    max-width: 370px;
+    height: auto;
+}
+
+#textoQuemSomos p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+#bolinha {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -120px;
+    margin-bottom: -100px;
+}
+
+#bolinha img {
+    width: 200px;
+    display: block;
+    margin-top: 80px;
+}
+
+#tituloObjetivo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 50px;
+}
+
+#nosso {
+    color: white;
+    font-size: 80px;
+    margin: 0;
+    margin-right: 120px;
+    /* desloca para a esquerda */
+    line-height: 1;
+}
+
+#objtv {
+    color: #F36F07;
+    font-size: 60px;
+    margin: 0;
+    margin-left: 120px;
+    /* desloca para a direita */
+    line-height: 1;
+}
+
+#pai {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+#um,
+#dois {
+    background: #434144;
+    width: 320px;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    /* Adiciona suavidade ao movimento */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Move o card para cima ao passar o mouse */
+#um:hover,
+#dois:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+    /* Sombra opcional para destacar */
+}
+
+#um img,
+#dois img {
+    width: 100%;
+    display: block;
+}
+
+#um p,
+#dois p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 18px;
+    margin: 0;
+}
+
+#laranja {
+    margin-top: 100px;
+    background-color: #F36F07;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#laranja img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 200px;
+
+}
+
+#rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    background-color: #000000;
+    /* Fundo preto no meio */
+    border: 3px solid #F36F07;
+    /* Linha sólida colorida (3px de espessura) */
+    color: #ffffff;
+    /* Cor do texto (para aparecer no fundo preto) */
+    padding: 20px;
+}
+
+#ftr {
+    width: 180px;
+    height: auto;
+}
+
+#informacoes {
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+#endereco,
+#telefone,
+#email {
+    display: flex;
+    flex-direction: column;
+}
+
+#endereco p,
+#telefone p,
+#email p {
+    margin: 4px 0;
+}
+
+@media (max-width:620px) {
+    footer {
+        margin-top: 100px;
+        color: white;
+        padding: 8px;
+    }
+
+    #rodape {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    #ftr {
+        width: 20px;
+        height: auto;
+    }
+
+    #informacoes {
+        display: flex;
+        flex: 1;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+
+    #endereco,
+    #telefone,
+    #email {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #endereco p,
+    #telefone p,
+    #email p {
+        margin: 1px;
+    }
+}
+
+@media (max-width:768px) {
+
+    #QuemSomos {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #textoQuemSomos p {
+        text-align: center;
+    }
+
+    #topo a {
+        text-decoration: none;
+        color: #F36F07;
+        padding: 10px;
+        font-size: 20px;
+        transition: 0.3s;
+    }
+
+    #topo a:hover {
+        text-decoration: underline;
+        font-size: 25px;
+    }
+
+    #laranja {
+        margin-top: 90px;
+        background-color: #F36F07;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    #laranja img {
+        max-width: 50%;
+        height: auto;
+    }
+
+
+}
+
+@media (max-width:1580px) {
+    #laranja {
+        margin-top: 90px;
+        background-color: #F36F07;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    #laranja img {
+        max-width: 50%;
+        height: auto;
+    }
+
+    footer {
+        margin-top: 200px;
+        color: white;
+    }
+
+    #rodape {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    #ftr {
+        width: 100px;
+        height: auto;
+    }
+
+    #informacoes {
+        display: flex;
+        flex: 1;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #endereco,
+    #telefone,
+    #email {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #endereco p,
+    #telefone p,
+    #email p {
+        margin: 1px 0;
+    }
+}
+
+@media (max-width:658px) {
+
+    #bolinha img {
+        width: 100px;
+    }
+
+    footer {
+        margin-top: 100px;
+        color: white;
+        padding: 8px;
+    }
+
+    #rodape {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    #ftr {
+        width: 60px;
+        height: auto;
+    }
+
+    #informacoes {
+        display: flex;
+        flex: 1;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+
+    #endereco,
+    #telefone,
+    #email {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #endereco p,
+    #telefone p,
+    #email p {
+        margin: 1px;
+    }
+}
+
+@media (max-width:580px) {
+
+    #nosso {
+        font-size: 50px;
+        margin-right: 60px;
+    }
+
+    #objtv {
+        font-size: 30px;
+        margin-left: 60px;
+    }
+
+    #topo a {
+        text-decoration: none;
+        color: orangered;
+        padding: 10px;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    #topo a:hover {
+        text-decoration: underline;
+        font-size: 18px;
+    }
+
+}
+
+@media (max-width:470px) {
+
+    #nosso {
+        font-size: 30px;
+        margin-right: 30px;
+    }
+
+    #objtv {
+        font-size: 25px;
+        margin-left: 30px;
+    }
+
+    #topo a {
+        text-decoration: none;
+        color: orangered;
+        padding: 10px;
+        font-size: 10px;
+        transition: 0.3s;
+    }
+
+    #topo a:hover {
+        text-decoration: underline;
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width:515px) {
+    footer {
+        margin-top: 100px;
+        color: white;
+        padding: 5px;
+    }
+
+    #rodape {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    #ftr {
+        width: 40px;
+        height: auto;
+    }
+
+    #informacoes {
+        display: flex;
+        flex: 1;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+
+    #endereco,
+    #telefone,
+    #email {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #endereco p,
+    #telefone p,
+    #email p {
+        margin: 1px;
+        font-size: 12px;
+    }
+}
