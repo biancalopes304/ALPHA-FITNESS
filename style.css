@@ -5,17 +5,22 @@
 body {
     background-color: black;
 }
+
 /* DESLIZAMENTO TOPO */
 html {
     scroll-behavior: smooth;
 }
+
 #textoQuemSomos,
-#tituloObjetivo,
+#titulo1,
+#agendar,
 #informacoes {
     scroll-margin-top: 140px;
 }
+
 /* TOPO */
-header, #topo {
+header,
+#topo {
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -130,7 +135,7 @@ header, #topo {
     margin-top: 80px;
 }
 
-#tituloObjetivo {
+#titulo {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -138,7 +143,7 @@ header, #topo {
     margin-bottom: 50px;
 }
 
-#nosso {
+#titulo1 {
     color: white;
     font-size: 80px;
     margin: 0;
@@ -147,7 +152,7 @@ header, #topo {
     line-height: 1;
 }
 
-#objtv {
+#titulo2 {
     color: #F36F07;
     font-size: 60px;
     margin: 0;
@@ -164,8 +169,7 @@ header, #topo {
     flex-wrap: wrap;
 }
 
-#um,
-#dois {
+#um {
     background: #434144;
     width: 320px;
     border-radius: 8px;
@@ -178,15 +182,13 @@ header, #topo {
 }
 
 /* Move o card para cima ao passar o mouse */
-#um:hover,
-#dois:hover {
+#um:hover {
     transform: translateY(-10px);
     box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
     /* Sombra opcional para destacar */
 }
 
-#um img,
-#dois img {
+#um img {
     width: 100%;
     display: block;
 }
@@ -198,6 +200,16 @@ header, #topo {
     line-height: 1.5;
     padding: 18px;
     margin: 0;
+}
+
+#botao_agendar {
+    color: #F36F07;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#botao_agendar:hover {
+    color: #e68d49;
 }
 
 #laranja {
@@ -219,6 +231,10 @@ header, #topo {
 footer {
     margin-top: 200px;
 
+}
+
+#redes img {
+    width: 60px;
 }
 
 #rodape {
@@ -486,6 +502,10 @@ footer {
         margin-left: 30px;
     }
 
+    #agendar h1 {
+        font-size: 40px;
+    }
+
     #topo a {
         text-decoration: none;
         color: orangered;
@@ -521,6 +541,10 @@ footer {
         height: auto;
     }
 
+    #agendar h1 {
+        font-size: 50px;
+    }
+
     #informacoes {
         display: flex;
         flex: 1;
@@ -542,4 +566,35 @@ footer {
         margin: 1px;
         font-size: 12px;
     }
+}
+
+@media (max-width:420px) {
+
+    #titulo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    #titulo1 {
+        color: white;
+        font-size: 40px;
+        margin: 0;
+        margin-right: 120px;
+        /* desloca para a esquerda */
+        line-height: 1;
+    }
+
+    #titulo2 {
+        color: #F36F07;
+        font-size: 25px;
+        margin: 0;
+        margin-left: 80px;
+        /* desloca para a direita */
+        line-height: 1;
+    }
+
+ 
 }
