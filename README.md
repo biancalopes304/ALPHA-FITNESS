@@ -4,7 +4,7 @@ Um projeto de desenvolvimento web criado para uma academia fictícia, com o obje
 
 ## 🌐 Projeto
 
-[**Acesse o repositório Alpha Fitness no GitHub**](https://biancalopes304.github.io/ALPHA-FITNESS/)
+[**Acesse o link do projeto**](https://biancalopes304.github.io/ALPHA-FITNESS/)
 
 ## ✨ Funcionalidades
 
