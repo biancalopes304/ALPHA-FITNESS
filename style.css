@@ -1,9 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
 * {
     margin: 0;
 }
 
 body {
     background-color: black;
+    
 }
 
 /* DESLIZAMENTO TOPO */
@@ -14,9 +18,14 @@ html {
 #textoQuemSomos,
 #titulo1,
 #agendar,
+#planos,
 #informacoes {
+    margin-top: 90px;
     scroll-margin-top: 140px;
+    
+    font-family: 'Montserrat', sans-serif;
 }
+
 
 /* TOPO */
 header,
@@ -39,9 +48,10 @@ header,
 }
 
 /* IMG */
-#logo {
-    width: 40px;
-    height: 40px;
+
+#logo{
+    width: 150px;
+    height: 150px;
     margin-right: 30px;
 }
 
@@ -72,18 +82,55 @@ header,
 }
 
 /* IMAGEM DO MEIO */
-#fotomeio {
+
+#inicio {
+    
+    font-family: 'Bebas Neue', sans-serif;
     display: flex;
-    justify-content: center;
-    margin: 50px 0;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 60px;
+    color: white;
 }
 
-#imagemMeio {
-    width: 90%;
-    max-width: 1200px;
-    height: auto;
-    border-radius: 15px;
+
+#textoInicio {
+    width: 45%;
 }
+
+#textoInicio h1 {
+    font-size: 45px;
+}
+
+#textoInicio h2 {
+    color: #F36F07;
+    font-size: 35px;
+}
+
+#textoInicio p {
+    color: #ccc;
+    font-size: 18px;
+}
+
+#textoInicio a {
+    display: inline-block;
+    background-color: #F36F07;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#imagemInicio {
+    width: 50%;
+}
+
+#imagemInicio img {
+    width: 100%;
+    border-radius: 10px;
+}
+
 
 /* QUEM SOMOS */
 #QuemSomos {
@@ -122,20 +169,8 @@ header,
     line-height: 1.6;
 }
 
-#bolinha {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: -120px;
-    margin-bottom: -100px;
-}
-
-#bolinha img {
-    width: 200px;
-    display: block;
-    margin-top: 80px;
-}
-
 #titulo {
+    margin-top: 90px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -170,7 +205,6 @@ header,
 }
 
 #um {
-    background: #434144;
     width: 320px;
     border-radius: 8px;
     overflow: hidden;
@@ -179,12 +213,13 @@ header,
     /* Adiciona suavidade ao movimento */
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
+     border: 2px solid #F36F07;
 }
 
 /* Move o card para cima ao passar o mouse */
 #um:hover {
     transform: translateY(-10px);
-    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 15px rgba(243, 111, 7, 0.3);
     /* Sombra opcional para destacar */
 }
 
@@ -192,9 +227,14 @@ header,
     width: 100%;
     display: block;
 }
-
-#um p,
-#dois p {
+#um h1{
+    color: white;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 18px;
+    margin: 0;
+}
+#um p{
     color: white;
     font-size: 15px;
     line-height: 1.5;
@@ -203,13 +243,24 @@ header,
 }
 
 #botao_agendar {
-    color: #F36F07;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+
+    background-color: #F36F07;
+    color: black;
+
     text-decoration: none;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px 35px;
+    border-radius: 5px;
+
+    transition: 0.3s;
 }
 
 #botao_agendar:hover {
-    color: #e68d49;
+    background-color: #bd580c;
+    color: white;
+    letter-spacing: 2px;
 }
 
 #laranja {
@@ -226,101 +277,240 @@ header,
     height: auto;
 }
 
-/* FOOTER */
 
-footer {
-    margin-top: 200px;
+/* SEÇÃO DE PLANOS */
 
+#planos {
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
 }
 
-#redes img {
-    width: 60px;
+#planos h1 {
+    font-size: 35px;
 }
 
-#rodape {
+#pai-planos {
     display: flex;
-    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.plano {
+    border: 2px solid #F36F07;
+    border-radius: 10px;
+    width: 250px;
+    padding: 25px;
+    transition: 0.3s;
+}
+.plano:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(243, 111, 7, 0.3);
+}
+.plano h2 {
+    color: #F36F07;
+}
+
+.plano h3 {
+    font-size: 25px;
+}
+
+.plano p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.plano a {
+    background-color: #F36F07;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+
+.plano a:hover {
+    background-color: white;
+    color: #F36F07;
+}
+
+
+
+/* RODAPÉ */
+.rodape {
+    margin-top: 90px;
+    background: black;
+    color: #fff;
+    padding: 55px 8% 20px;
+    border-top: 3px solid #ff8000;
+}
+
+.rodape-container {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.2fr 1.2fr;
+    gap: 40px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.rodape-coluna h3 {
+    color: #ff8000;
+    font-size: 19px;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+.rodape-coluna h3::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #ff8000;
+    margin-top: 10px;
+}
+
+.logo-rodape {
+    width: 190px;
+    max-width: 100%;
+    margin-bottom: 15px;
+}
+
+.rodape-coluna p {
+    color: #aaa;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.rodape-coluna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rodape-coluna li {
+    margin-bottom: 13px;
+    color: #bbb;
+    font-size: 14px;
+}
+
+.rodape-coluna a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape-coluna a:hover {
+    color: #ff8000;
+    padding-left: 5px;
+}
+
+/* REDES SOCIAIS */
+.redes-sociais {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.redes-sociais a {
+    font-size: 12px;
+    border: 1px solid #555;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+/* BOTÃO */
+.botao-rodape {
+    display: inline-block;
+    background: #ff8000;
+    color: #000 !important;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.botao-rodape:hover {
+    background: #fff;
+    padding-left: 22px !important;
+}
+
+/* PARTE INFERIOR */
+.rodape-final {
+    border-top: 1px solid #333;
+    margin-top: 45px;
+    padding-top: 20px;
+
+    display: flex;
     justify-content: space-between;
-    gap: 40px;
+    align-items: center;
     flex-wrap: wrap;
-    background-color: #000000;
-    /* Fundo preto no meio */
-    border: 3px solid #F36F07;
-    /* Linha sólida colorida (3px de espessura) */
-    color: #ffffff;
-    /* Cor do texto (para aparecer no fundo preto) */
-    padding: 20px;
+    gap: 15px;
 }
 
-#ftr {
-    width: 180px;
-    height: auto;
+.rodape-final p,
+.rodape-final span {
+    color: #888;
+    font-size: 13px;
 }
 
-#informacoes {
-    display: flex;
-    flex: 1;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
-    gap: 40px;
+.rodape-final strong {
+    color: #ff8000;
 }
 
-#endereco,
-#telefone,
-#email {
-    display: flex;
-    flex-direction: column;
-}
 
-#endereco p,
-#telefone p,
-#email p {
-    margin: 4px 0;
-}
+/* RESPONSIVIDADE */
 
-@media (max-width:620px) {
-    footer {
-        margin-top: 100px;
-        color: white;
-        padding: 8px;
+@media (max-width: 768px) {
+
+    .container-planos {
+        gap: 35px;
     }
 
-    #rodape {
-        display: flex;
+    .destaque {
+        transform: none;
+    }
+
+    #titulo-planos h1 {
+        font-size: 32px;
+    }
+    #pai-planos {
+        flex-direction: column;
         align-items: center;
-        justify-content: space-between;
-        gap: 8px;
-        flex-wrap: wrap;
+    }
+      #inicio {
+        flex-direction: column;
+        text-align: center;
     }
 
-    #ftr {
-        width: 20px;
+    #textoInicio,
+    #imagemInicio {
+        width: 100%;
+    }
+
+    #textoInicio h1 {
+        font-size: 32px;
+    }
+
+}
+@media (max-width: 900px) {
+
+    .rodape-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #laranja img {
+        max-width: 50%;
         height: auto;
     }
 
-    #informacoes {
-        display: flex;
-        flex: 1;
-        justify-content: space-evenly;
-        flex-wrap: wrap;
-        gap: 2px;
-    }
-
-    #endereco,
-    #telefone,
-    #email {
-        display: flex;
-        flex-direction: column;
-    }
-
-    #endereco p,
-    #telefone p,
-    #email p {
-        margin: 1px;
-    }
 }
 
-@media (max-width:768px) {
+
+/* =================================
+   TABLETS - ATÉ 768PX
+================================= */
+
+@media (max-width: 768px) {
 
     #QuemSomos {
         flex-direction: column;
@@ -331,259 +521,109 @@ footer {
         text-align: center;
     }
 
-    #topo a {
-        text-decoration: none;
-        color: #F36F07;
-        padding: 10px;
-        font-size: 20px;
-        transition: 0.3s;
-    }
-
-    #topo a:hover {
-        text-decoration: underline;
-        font-size: 25px;
-    }
-
     #laranja {
-        margin-top: 90px;
-        background-color: #F36F07;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
         flex-wrap: wrap;
     }
-
-    #laranja img {
-        max-width: 50%;
-        height: auto;
-    }
-
 
 }
 
-@media (max-width:1580px) {
-    #laranja {
-        margin-top: 90px;
-        background-color: #F36F07;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-    }
 
-    #laranja img {
-        max-width: 50%;
-        height: auto;
-    }
+/* =================================
+   CELULARES - ATÉ 658PX
+================================= */
 
-    footer {
-        margin-top: 200px;
-        color: white;
-    }
-
-    #rodape {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-
-    #ftr {
-        width: 100px;
-        height: auto;
-    }
-
-    #informacoes {
-        display: flex;
-        flex: 1;
-        justify-content: space-evenly;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    #endereco,
-    #telefone,
-    #email {
-        display: flex;
-        flex-direction: column;
-    }
-
-    #endereco p,
-    #telefone p,
-    #email p {
-        margin: 1px 0;
-    }
-}
-
-@media (max-width:658px) {
+@media (max-width: 658px) {
 
     #bolinha img {
         width: 100px;
     }
 
-    footer {
-        margin-top: 100px;
-        color: white;
-        padding: 8px;
+    .rodape {
+        padding: 40px 7% 20px;
     }
 
-    #rodape {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 8px;
-        flex-wrap: wrap;
+    .rodape-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
 
-    #ftr {
-        width: 60px;
-        height: auto;
-    }
-
-    #informacoes {
-        display: flex;
-        flex: 1;
-        justify-content: space-evenly;
-        flex-wrap: wrap;
-        gap: 2px;
-    }
-
-    #endereco,
-    #telefone,
-    #email {
-        display: flex;
+    .rodape-final {
         flex-direction: column;
+        text-align: center;
     }
 
-    #endereco p,
-    #telefone p,
-    #email p {
-        margin: 1px;
-    }
 }
 
-@media (max-width:580px) {
+
+/* =================================
+   CELULARES MENORES - ATÉ 580PX
+================================= */
+
+@media (max-width: 580px) {
 
     #nosso {
-        font-size: 50px;
-        margin-right: 60px;
+        font-size: 40px;
+        margin-right: 0;
     }
 
     #objtv {
-        font-size: 30px;
-        margin-left: 60px;
+        font-size: 28px;
+        margin-left: 0;
     }
 
     #topo a {
-        text-decoration: none;
-        color: orangered;
-        padding: 10px;
         font-size: 14px;
-        transition: 0.3s;
-    }
-
-    #topo a:hover {
-        text-decoration: underline;
-        font-size: 18px;
+        padding: 6px;
     }
 
 }
 
-@media (max-width:470px) {
+
+/* =================================
+   CELULARES PEQUENOS - ATÉ 470PX
+================================= */
+
+@media (max-width: 470px) {
 
     #nosso {
         font-size: 30px;
-        margin-right: 30px;
     }
 
     #objtv {
-        font-size: 25px;
-        margin-left: 30px;
+        font-size: 24px;
     }
 
     #agendar h1 {
-        font-size: 40px;
+        font-size: clamp(25px, 8vw, 40px);
     }
 
     #topo a {
-        text-decoration: none;
-        color: orangered;
-        padding: 10px;
-        font-size: 10px;
-        transition: 0.3s;
-    }
-
-    #topo a:hover {
-        text-decoration: underline;
-        font-size: 15px;
-    }
-
-}
-
-@media (max-width:515px) {
-    footer {
-        margin-top: 100px;
-        color: white;
+        font-size: 11px;
         padding: 5px;
     }
 
-    #rodape {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 8px;
-        flex-wrap: wrap;
-    }
-
-    #ftr {
-        width: 40px;
-        height: auto;
-    }
-
-    #agendar h1 {
-        font-size: 50px;
-    }
-
-    #informacoes {
-        display: flex;
-        flex: 1;
-        justify-content: space-evenly;
-        flex-wrap: wrap;
-        gap: 2px;
-    }
-
-    #endereco,
-    #telefone,
-    #email {
-        display: flex;
-        flex-direction: column;
-    }
-
-    #endereco p,
-    #telefone p,
-    #email p {
-        margin: 1px;
-        font-size: 12px;
-    }
 }
 
-@media (max-width:420px) {
+
+/* =================================
+   AJUSTES FINAIS - ATÉ 420PX
+================================= */
+
+@media (max-width: 420px) {
 
     #titulo {
         display: flex;
         flex-direction: column;
         align-items: center;
+        text-align: center;
         gap: 8px;
         margin-bottom: 30px;
     }
 
     #titulo1 {
         color: white;
-        font-size: 40px;
+        font-size: 35px;
         margin: 0;
-        margin-right: 120px;
-        /* desloca para a esquerda */
         line-height: 1;
     }
 
@@ -591,10 +631,7 @@ footer {
         color: #F36F07;
         font-size: 25px;
         margin: 0;
-        margin-left: 80px;
-        /* desloca para a direita */
         line-height: 1;
     }
 
- 
 }
